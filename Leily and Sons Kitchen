@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leily & Sons Kitchen</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-green-700 text-white">
+    <div class="max-w-6xl mx-auto px-6 py-8 text-center">
+      <h1 class="text-4xl font-bold">Leily & Sons Kitchen</h1>
+      <p class="mt-2 text-lg">Authentic Malaysian Flavours</p>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="max-w-6xl mx-auto px-6 py-12 text-center">
+    <h2 class="text-3xl font-semibold">Chef's Signature Menu</h2>
+    <p class="mt-3 text-gray-600">Freshly prepared daily with quality ingredients</p>
+  </section>
+
+  <!-- Menu Grid -->
+  <section class="max-w-6xl mx-auto px-6 pb-16">
+    <div class="grid md:grid-cols-2 gap-6">
+
+      <div class="bg-white p-6 rounded-2xl shadow">
+        <h3 class="text-xl font-bold">Traditional Nasi Lemak</h3>
+        <p class="text-gray-600 mt-2">Fragrant coconut rice with classic condiments.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl shadow">
+        <h3 class="text-xl font-bold">Grilled Chicken Nasi Lemak</h3>
+        <p class="text-gray-600 mt-2">Nasi lemak paired with tender flame‑grilled chicken.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl shadow">
+        <h3 class="text-xl font-bold">Crispy Fried Chicken Nasi Lemak</h3>
+        <p class="text-gray-600 mt-2">Signature nasi lemak served with golden fried chicken.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl shadow">
+        <h3 class="text-xl font-bold">Mee Rebus Ayam</h3>
+        <p class="text-gray-600 mt-2">Yellow noodles in rich gravy topped with tender chicken.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl shadow">
+        <h3 class="text-xl font-bold">Fried Mee</h3>
+        <p class="text-gray-600 mt-2">Wok‑fried yellow noodles with savory seasoning.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl shadow">
+        <h3 class="text-xl font-bold">Fried Kuey Teow</h3>
+        <p class="text-gray-600 mt-2">Flat rice noodles stir‑fried in classic Malaysian style.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl shadow">
+        <h3 class="text-xl font-bold">Soto Bihun</h3>
+        <p class="text-gray-600 mt-2">Fragrant chicken soup with rice vermicelli and herbs.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl shadow">
+        <h3 class="text-xl font-bold">Soto Mee</h3>
+        <p class="text-gray-600 mt-2">Aromatic spiced broth with yellow noodles and chicken.</p>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl shadow md:col-span-2">
+        <h3 class="text-xl font-bold">Nasi Bajet Set</h3>
+        <p class="text-gray-600 mt-2">Steamed rice served with savory chicken and seasonal vegetables.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <footer class="bg-gray-900 text-white">
+    <div class="max-w-6xl mx-auto px-6 py-10 text-center">
+      <h3 class="text-2xl font-semibold">Order Now</h3>
+      <p class="mt-3">WhatsApp: 011‑2377 1361</p>
+      <p class="mt-1 text-sm text-gray-400">© 2026 Leily & Sons Kitchen</p>
+    </div>
+  </footer>
+
+</body>
+</html>
